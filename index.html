@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horváth János Elméleti Líceum, Margitta</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #1a4f63; background: #fff; }
+
+  header.top {
+    text-align: center;
+    padding: 30px 20px 15px;
+  }
+  header.top h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+    color: #1f6f8b;
+    font-weight: normal;
+    line-height: 1.1;
+  }
+  header.top p {
+    font-size: 16px;
+    color: #1f6f8b;
+    margin-top: 10px;
+  }
+
+  /* Mobil menüsáv hamburgerrel */
+  .mobile-bar {
+    display: none;
+    background: #1c5f78;
+    padding: 18px 0;
+    text-align: center;
+  }
+  .mobile-bar .hamburger {
+    display: inline-block;
+    width: 40px;
+  }
+  .mobile-bar .hamburger div {
+    height: 5px;
+    background: #fff;
+    margin: 6px 0;
+  }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    line-height: 0;
+  }
+  .hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .hero .overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 48px;
+  color: #1f6f8b;
+  font-weight: normal;
+  line-height: 1.1;
+  background-color: white;
+  
+}
+
+  .overlay-text{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+    color: #1f6f8b;
+  }
+  
+
+  main {
+    background: #eef0ee;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .logo-placeholder {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #999;
+  }
+  .welcome {
+    text-align: center;
+    flex: 1;
+  }
+  .welcome h2 {
+    color: #1f6f8b;
+    font-weight: bold;
+    font-size: 26px;
+    line-height: 1.5;
+  }
+  .search-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  .search-box form {
+    display: flex;
+  }
+  .search-box input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    width: 180px;
+    font-size: 14px;
+  }
+  .search-box button {
+    background: #1c5f78;
+    color: #fff;
+    border: none;
+    padding: 0 14px;
+    cursor: pointer;
+  }
+  .classroom-btn {
+    background: #1c88c7;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .classroom-btn .icon {
+    background: #fff;
+    color: #db4437;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 2px;
+    font-size: 11px;
+  }
+
+  /* --- MOBIL NÉZET (kb. 600px alatt) --- */
+  @media (max-width: 600px) {
+    header.top h1 {
+      font-size: 44px;
+    }
+    header.top p {
+      font-size: 15px;
+    }
+    .mobile-bar {
+      display: block;
+    }
+    .hero .overlay-text {
+        font-size: 22px;      /* kisebb méret mobilon, hogy elférjen */
+        width: 90%;
+        }
+
+    .overlay-text{
+        font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+    color: #1f6f8b;
+    }
+    main {
+      flex-direction: column;
+      text-align: center;
+    }
+    .search-box {
+      align-items: center;
+      width: 100%;
+    }
+    .search-box form {
+      width: 100%;
+    }
+    .search-box input {
+      flex: 1;
+    }
+    .welcome h2 {
+      font-size: 24px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1>Horváth János Elméleti Líceum, Margitta</h1>
+  <p>Liceul Teoretic "Horváth János", Marghita</p>
+</header>
+
+<div class="mobile-bar">
+  <div class="hamburger">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</div>
+
+<div class="hero">
+  <img src="kep.jpg" alt="Iskolaépület">
+  <div class="overlay-text">Kedvenc diákunk: Borsi Aliz. Dinnyét árul. Büszkék vagyunk rá.</div>
+</div>
+
+<main>
+  <div class="logo-placeholder"></div>
+  <div class="welcome">
+    <h2>Üdvözöljük a<br>Horváth János Elméleti Líceum<br>honlapján!</h2>
+  </div>
+  <div class="search-box">
+    <form>
+      <input type="text" placeholder="Search...">
+      <button type="submit">🔍</button>
+    </form>
+    <a href="#" class="classroom-btn"><span class="icon">H</span> Google Classroom</a>
+  </div>
+</main>
+
+</body>
+</html>
